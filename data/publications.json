@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:50:11+00:00",
+  "generated_at": "2026-12-03T04:05:37+00:00",
   "member_count": 10,
   "item_count": 133,
   "warnings": [
@@ -34,7 +34,7 @@
     "Francesco A. Genco: BIBTEX export failed (BibTeX export for Francesco A. Genco did not yield any items)",
     "Francesco A. Genco: RIS export failed (RIS export for Francesco A. Genco did not yield any items)",
     "Jürgen Landes: CSV export failed (CSV export for Jürgen Landes did not yield any items)",
-    "Jürgen Landes: BIBTEX export failed (BibTeX export for Jürgen Landes did not yield any items)",
+    "Jürgen Landes: BIBTEX export failed (HTTPSConnectionPool(host='air.unimi.it', port=443): Read timed out. (read timeout=45))",
     "Jürgen Landes: RIS export failed (RIS export for Jürgen Landes did not yield any items)",
     "Paolo Baldi: CSV export failed (CSV export for Paolo Baldi did not yield any items)",
     "Paolo Baldi: BIBTEX export failed (BibTeX export for Paolo Baldi did not yield any items)",
