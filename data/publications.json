@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:05:37+00:00",
+  "generated_at": "2026-12-04T05:25:01+00:00",
   "member_count": 10,
   "item_count": 133,
   "warnings": [
@@ -34,7 +34,7 @@
     "Francesco A. Genco: BIBTEX export failed (BibTeX export for Francesco A. Genco did not yield any items)",
     "Francesco A. Genco: RIS export failed (RIS export for Francesco A. Genco did not yield any items)",
     "Jürgen Landes: CSV export failed (CSV export for Jürgen Landes did not yield any items)",
-    "Jürgen Landes: BIBTEX export failed (HTTPSConnectionPool(host='air.unimi.it', port=443): Read timed out. (read timeout=45))",
+    "Jürgen Landes: BIBTEX export failed (BibTeX export for Jürgen Landes did not yield any items)",
     "Jürgen Landes: RIS export failed (RIS export for Jürgen Landes did not yield any items)",
     "Paolo Baldi: CSV export failed (CSV export for Paolo Baldi did not yield any items)",
     "Paolo Baldi: BIBTEX export failed (BibTeX export for Paolo Baldi did not yield any items)",
@@ -1502,6 +1502,19 @@
       ]
     },
     {
+      "title": "Classical logic, argument and dialectic",
+      "year": 2018,
+      "authors": "M. D'Agostino S. Modgil",
+      "type": "Article (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/588205",
+      "journal_or_publisher": "ARTIFICIAL INTELLIGENCE",
+      "abstract": "-",
+      "members": [
+        "Marcello D'Agostino"
+      ]
+    },
+    {
       "title": "Classical Proofs as Parallel Programs",
       "year": 2018,
       "authors": "Aschieri, Federico Ciabattoni, Agata Genco, Francesco Antonio",
@@ -1551,19 +1564,6 @@
       "abstract": "-",
       "members": [
         "Francesco A. Genco"
-      ]
-    },
-    {
-      "title": "Introduction : the Governance of Algorithms",
-      "year": 2018,
-      "authors": "D’Agostino, Marcello Durante, Massimo",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/637124",
-      "journal_or_publisher": "PHILOSOPHY & TECHNOLOGY",
-      "abstract": "-",
-      "members": [
-        "Marcello D'Agostino"
       ]
     },
     {
