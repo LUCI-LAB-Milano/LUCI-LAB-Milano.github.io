@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:01:53+00:00",
+  "generated_at": "2026-12-10T19:51:46+00:00",
   "member_count": 10,
   "item_count": 133,
   "warnings": [
@@ -1109,19 +1109,6 @@
       ]
     },
     {
-      "title": "Artificial intelligence methods for a Bayesian epistemology-powered evidence evaluation",
-      "year": 2021,
-      "authors": "De Pretis, Francesco Landes, Jürgen Peden, William",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/948198",
-      "journal_or_publisher": "JOURNAL OF EVALUATION IN CLINICAL PRACTICE",
-      "abstract": "-",
-      "members": [
-        "Jürgen Landes"
-      ]
-    },
-    {
       "title": "Bilattice CADIAG-II: Theory and Experimental Results",
       "year": 2021,
       "authors": "Baldi P. Ciabattoni A. Adlassnig K. -P.",
@@ -1145,6 +1132,19 @@
       "abstract": "-",
       "members": [
         "Francesco A. Genco"
+      ]
+    },
+    {
+      "title": "EA³: A softmax algorithm for evidence appraisal aggregation [EA(3): A softmax algorithm for evidence appraisal aggregation]",
+      "year": 2021,
+      "authors": "De Pretis, Francesco Landes, J",
+      "type": "Article (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/938996",
+      "journal_or_publisher": "PLOS ONE",
+      "abstract": "-",
+      "members": [
+        "Jürgen Landes"
       ]
     },
     {
