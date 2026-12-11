@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:51:46+00:00",
+  "generated_at": "2026-12-11T21:02:15+00:00",
   "member_count": 10,
   "item_count": 133,
   "warnings": [
@@ -1135,19 +1135,6 @@
       ]
     },
     {
-      "title": "EA³: A softmax algorithm for evidence appraisal aggregation [EA(3): A softmax algorithm for evidence appraisal aggregation]",
-      "year": 2021,
-      "authors": "De Pretis, Francesco Landes, J",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/938996",
-      "journal_or_publisher": "PLOS ONE",
-      "abstract": "-",
-      "members": [
-        "Jürgen Landes"
-      ]
-    },
-    {
       "title": "Formal explanations as logical derivations",
       "year": 2021,
       "authors": "Genco F. A.",
@@ -1246,6 +1233,19 @@
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/938991",
       "journal_or_publisher": "STUDIA LOGICA",
+      "abstract": "-",
+      "members": [
+        "Jürgen Landes"
+      ]
+    },
+    {
+      "title": "The variety of evidence thesis and its independence of degrees of independence",
+      "year": 2021,
+      "authors": "J. Landes",
+      "type": "Article (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/938994",
+      "journal_or_publisher": "SYNTHESE",
       "abstract": "-",
       "members": [
         "Jürgen Landes"
@@ -1502,13 +1502,13 @@
       ]
     },
     {
-      "title": "Classical logic, argument and dialectic",
+      "title": "A Study of Argumentative Characterisations of Preferred Subtheories",
       "year": 2018,
       "authors": "M. D'Agostino S. Modgil",
-      "type": "Article (author)",
+      "type": "Book Part (author)",
       "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/588205",
-      "journal_or_publisher": "ARTIFICIAL INTELLIGENCE",
+      "air_url": "https://air.unimi.it/handle/2434/588200",
+      "journal_or_publisher": "Iinternational Joint Conferences in Artificial Intelligence (IJCA)",
       "abstract": "-",
       "members": [
         "Marcello D'Agostino"
