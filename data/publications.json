@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:09:33+00:00",
+  "generated_at": "2026-12-20T10:16:19+00:00",
   "member_count": 10,
   "item_count": 133,
   "warnings": [
@@ -1109,19 +1109,6 @@
       ]
     },
     {
-      "title": "Artificial intelligence methods for a Bayesian epistemology-powered evidence evaluation",
-      "year": 2021,
-      "authors": "De Pretis, Francesco Landes, Jürgen Peden, William",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/948198",
-      "journal_or_publisher": "JOURNAL OF EVALUATION IN CLINICAL PRACTICE",
-      "abstract": "-",
-      "members": [
-        "Jürgen Landes"
-      ]
-    },
-    {
       "title": "Bilattice CADIAG-II: Theory and Experimental Results",
       "year": 2021,
       "authors": "Baldi P. Ciabattoni A. Adlassnig K. -P.",
@@ -1239,13 +1226,26 @@
       ]
     },
     {
-      "title": "The Entropy-Limit (Conjecture) for Σ₂-Premisses [The Entropy-Limit (Conjecture) for Sigma(2)-Premisses]",
+      "title": "The Principal Principle, admissibility, and normal informal standards of what is reasonable",
       "year": 2021,
       "authors": "J. Landes",
       "type": "Article (author)",
       "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/938991",
-      "journal_or_publisher": "STUDIA LOGICA",
+      "air_url": "https://air.unimi.it/handle/2434/938995",
+      "journal_or_publisher": "EUROPEAN JOURNAL FOR PHILOSOPHY OF SCIENCE",
+      "abstract": "-",
+      "members": [
+        "Jürgen Landes"
+      ]
+    },
+    {
+      "title": "The variety of evidence thesis and its independence of degrees of independence",
+      "year": 2021,
+      "authors": "J. Landes",
+      "type": "Article (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/938994",
+      "journal_or_publisher": "SYNTHESE",
       "abstract": "-",
       "members": [
         "Jürgen Landes"
