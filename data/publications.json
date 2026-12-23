@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:58:43+00:00",
+  "generated_at": "2026-12-23T11:39:36+00:00",
   "member_count": 10,
   "item_count": 133,
   "warnings": [
@@ -1220,9 +1220,22 @@
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/871297",
       "journal_or_publisher": "LECTURE NOTES IN ARTIFICIAL INTELLIGENCE",
-      "abstract": "",
+      "abstract": "-",
       "members": [
         "Hykel Hosni"
+      ]
+    },
+    {
+      "title": "The Entropy-Limit (Conjecture) for Σ₂-Premisses [The Entropy-Limit (Conjecture) for Sigma(2)-Premisses]",
+      "year": 2021,
+      "authors": "J. Landes",
+      "type": "Article (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/938991",
+      "journal_or_publisher": "STUDIA LOGICA",
+      "abstract": "-",
+      "members": [
+        "Jürgen Landes"
       ]
     },
     {
@@ -1233,19 +1246,6 @@
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/938995",
       "journal_or_publisher": "EUROPEAN JOURNAL FOR PHILOSOPHY OF SCIENCE",
-      "abstract": "-",
-      "members": [
-        "Jürgen Landes"
-      ]
-    },
-    {
-      "title": "The variety of evidence thesis and its independence of degrees of independence",
-      "year": 2021,
-      "authors": "J. Landes",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/938994",
-      "journal_or_publisher": "SYNTHESE",
       "abstract": "-",
       "members": [
         "Jürgen Landes"
