@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-28T13:20:39+00:00",
+  "generated_at": "2026-12-29T12:45:34+00:00",
   "member_count": 10,
   "item_count": 133,
   "warnings": [
     "Giuseppe Primiero: CSV export failed (CSV export for Giuseppe Primiero did not yield any items)",
     "Giuseppe Primiero: BIBTEX export failed (BibTeX export for Giuseppe Primiero did not yield any items)",
-    "Giuseppe Primiero: RIS export failed (RIS export for Giuseppe Primiero did not yield any items)",
+    "Giuseppe Primiero: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Hykel Hosni: CSV export failed (CSV export for Hykel Hosni did not yield any items)",
     "Hykel Hosni: BIBTEX export failed (BibTeX export for Hykel Hosni did not yield any items)",
-    "Hykel Hosni: RIS export failed (RIS export for Hykel Hosni did not yield any items)",
+    "Hykel Hosni: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Marcello D'Agostino: CSV export failed (CSV export for Marcello D'Agostino did not yield any items)",
     "Marcello D'Agostino: BIBTEX export failed (BibTeX export for Marcello D'Agostino did not yield any items)",
-    "Marcello D'Agostino: RIS export failed (RIS export for Marcello D'Agostino did not yield any items)",
+    "Marcello D'Agostino: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Costanza Larese: CSV export failed (CSV export for Costanza Larese did not yield any items)",
     "Costanza Larese: BIBTEX export failed (BibTeX export for Costanza Larese did not yield any items)",
-    "Costanza Larese: RIS export failed (RIS export for Costanza Larese did not yield any items)",
+    "Costanza Larese: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Ekaterina Kubyshkina: CSV export failed (CSV export for Ekaterina Kubyshkina did not yield any items)",
     "Ekaterina Kubyshkina: BIBTEX export failed (BibTeX export for Ekaterina Kubyshkina did not yield any items)",
-    "Ekaterina Kubyshkina: RIS export failed (RIS export for Ekaterina Kubyshkina did not yield any items)",
+    "Ekaterina Kubyshkina: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Luca Ausili: skipped (no AIR researcher URL configured)",
     "Stipe Pandžić: CSV export failed (CSV export for Stipe Pandžić did not yield any items)",
     "Stipe Pandžić: BIBTEX export failed (BibTeX export for Stipe Pandžić did not yield any items)",
-    "Stipe Pandžić: RIS export failed (RIS export for Stipe Pandžić did not yield any items)",
+    "Stipe Pandžić: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Francesco Ponti: skipped (no AIR researcher URL configured)",
     "Giovanni Duca: skipped (no AIR researcher URL configured)",
     "Giovanni Sanavio: skipped (no AIR researcher URL configured)",
     "Alberto Termine: skipped (no AIR researcher URL configured)",
     "Alejandro J. Solares-Rojas: CSV export failed (CSV export for Alejandro J. Solares-Rojas did not yield any items)",
     "Alejandro J. Solares-Rojas: BIBTEX export failed (BibTeX export for Alejandro J. Solares-Rojas did not yield any items)",
-    "Alejandro J. Solares-Rojas: RIS export failed (RIS export for Alejandro J. Solares-Rojas did not yield any items)",
+    "Alejandro J. Solares-Rojas: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Esther Anna Corsi: skipped (no AIR researcher URL configured)",
     "Francesco A. Genco: CSV export failed (CSV export for Francesco A. Genco did not yield any items)",
     "Francesco A. Genco: BIBTEX export failed (BibTeX export for Francesco A. Genco did not yield any items)",
-    "Francesco A. Genco: RIS export failed (RIS export for Francesco A. Genco did not yield any items)",
+    "Francesco A. Genco: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Jürgen Landes: CSV export failed (CSV export for Jürgen Landes did not yield any items)",
     "Jürgen Landes: BIBTEX export failed (BibTeX export for Jürgen Landes did not yield any items)",
-    "Jürgen Landes: RIS export failed (RIS export for Jürgen Landes did not yield any items)",
+    "Jürgen Landes: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Paolo Baldi: CSV export failed (CSV export for Paolo Baldi did not yield any items)",
     "Paolo Baldi: BIBTEX export failed (BibTeX export for Paolo Baldi did not yield any items)",
-    "Paolo Baldi: RIS export failed (RIS export for Paolo Baldi did not yield any items)",
+    "Paolo Baldi: RIS export failed (403 Client Error: Forbidden for url: https://air.unimi.it/)",
     "Soroush Rafiee Rad: skipped (no AIR researcher URL configured)"
   ],
   "items": [
@@ -49,8 +49,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1248517",
-      "journal_or_publisher": "OUTSTANDING CONTRIBUTIONS TO LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Alejandro J. Solares-Rojas",
         "Marcello D'Agostino"
@@ -63,8 +63,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1278295",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -76,8 +76,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1238739",
-      "journal_or_publisher": "SISTEMI INTELLIGENTI",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -89,8 +89,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1205667",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -102,8 +102,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1205671",
-      "journal_or_publisher": "SYNTHÈSE LIBRARY",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -115,8 +115,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1267056",
-      "journal_or_publisher": "LECTURE NOTES IN COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -128,8 +128,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1278296",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -141,8 +141,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1273378",
-      "journal_or_publisher": "LECTURE NOTES IN COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -154,8 +154,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1255119",
-      "journal_or_publisher": "OUTSTANDING CONTRIBUTIONS TO LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -167,8 +167,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1278555",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -180,7 +180,7 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1278554",
-      "journal_or_publisher": "MIT Press",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
@@ -193,7 +193,7 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1278535",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Giuseppe Primiero"
@@ -206,8 +206,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1216236",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -219,7 +219,7 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1157832",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Marcello D'Agostino"
@@ -232,8 +232,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1185435",
-      "journal_or_publisher": "JOURNAL OF APPLIED NON-CLASSICAL LOGICS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco",
         "Giuseppe Primiero"
@@ -246,8 +246,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1201335",
-      "journal_or_publisher": "LOGIQUE ET ANALYSE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -259,8 +259,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1206235",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -272,8 +272,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1206237",
-      "journal_or_publisher": "CEUR-WS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -285,7 +285,7 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1207975",
-      "journal_or_publisher": "Etica della Ricerca, Bioetica, Biodiritto e Biopolitica",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Giuseppe Primiero"
@@ -298,8 +298,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1145456",
-      "journal_or_publisher": "JOURNAL OF LOGIC AND COMPUTATION",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco",
         "Giuseppe Primiero"
@@ -312,8 +312,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1196095",
-      "journal_or_publisher": "JOURNAL OF APPLIED LOGICS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese",
         "Marcello D'Agostino"
@@ -326,7 +326,7 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1195056",
-      "journal_or_publisher": "HARVARD DATA SCIENCE REVIEW",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Giuseppe Primiero"
@@ -339,8 +339,8 @@
       "type": "Book (editor)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1164499",
-      "journal_or_publisher": "LOGIC, ARGUMENTATION & REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -352,8 +352,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1139855",
-      "journal_or_publisher": "LOGIC, ARGUMENTATION & REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -365,7 +365,7 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1159824",
-      "journal_or_publisher": "COLLANA DI STUDI SCIENTIFICI / UNIVERSITÀ DEGLI STUDI DI MILANO, DIPARTIMENTO DI STUDI INTERNAZIONALI, GIURIDICI E STORICO-POLITICI",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Francesco A. Genco",
@@ -379,8 +379,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1205398",
-      "journal_or_publisher": "College Publications",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -392,7 +392,7 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1248515",
-      "journal_or_publisher": "SEMINARI E CONVEGNI",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Costanza Larese",
@@ -407,7 +407,7 @@
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1256555",
       "journal_or_publisher": "",
-      "abstract": "-",
+      "abstract": "",
       "members": [
         "Giuseppe Primiero"
       ]
@@ -419,8 +419,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1195937",
-      "journal_or_publisher": "JOURNAL OF APPLIED LOGICS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -432,8 +432,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1135875",
-      "journal_or_publisher": "STUDIA LOGICA",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -445,8 +445,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189781",
-      "journal_or_publisher": "COMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -458,8 +458,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1024396",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -471,8 +471,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1160844",
-      "journal_or_publisher": "LOGIC JOURNAL OF THE IGPL",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -484,8 +484,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1106169",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -497,8 +497,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1127941",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco",
         "Giuseppe Primiero"
@@ -511,8 +511,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1024264",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -524,8 +524,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1078801",
-      "journal_or_publisher": "JOURNAL OF CAUSAL INFERENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -537,8 +537,8 @@
       "type": "Book (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1019663",
-      "journal_or_publisher": "STUDIES IN LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese",
         "Marcello D'Agostino"
@@ -551,8 +551,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1123616",
-      "journal_or_publisher": "FRONTIERS IN ARTIFICIAL INTELLIGENCE AND APPLICATIONS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -564,8 +564,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1075468",
-      "journal_or_publisher": "JOURNAL OF APPLIED NON-CLASSICAL LOGICS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -577,7 +577,7 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1022714",
-      "journal_or_publisher": "THE REASONER",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Jürgen Landes"
@@ -590,8 +590,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1106190",
-      "journal_or_publisher": "College Publications",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -603,8 +603,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1047128",
-      "journal_or_publisher": "CRITICAL PUBLIC HEALTH",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -616,8 +616,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1194155",
-      "journal_or_publisher": "LOGIC, ARGUMENTATION & REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes",
         "Paolo Baldi"
@@ -630,7 +630,7 @@
       "type": "Book (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1057168",
-      "journal_or_publisher": "PICCOLA BIBLIOTECA EINAUDI. MAPPE",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Marcello D'Agostino"
@@ -643,8 +643,8 @@
       "type": "Book (editor)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1106211",
-      "journal_or_publisher": "SYNTHÈSE LIBRARY",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -656,8 +656,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1127777",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -669,7 +669,7 @@
       "type": "",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1163796",
-      "journal_or_publisher": "SYNTHÈSE LIBRARY",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
@@ -682,8 +682,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/976228",
-      "journal_or_publisher": "ERKENNTNIS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -695,8 +695,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/952756",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF ENVIRONMENTAL RESEARCH AND PUBLIC HEALTH",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -708,8 +708,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/956480",
-      "journal_or_publisher": "JOURNAL FOR GENERAL PHILOSOPHY OF SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -721,8 +721,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1017688",
-      "journal_or_publisher": "SYNTHESE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese"
       ]
@@ -734,8 +734,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/978811",
-      "journal_or_publisher": "OPEN MATHEMATICS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -747,7 +747,7 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1035148",
-      "journal_or_publisher": "THE REASONER",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Francesco A. Genco"
@@ -760,8 +760,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/978869",
-      "journal_or_publisher": "LOGICA UNIVERSALIS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -773,7 +773,7 @@
       "type": "",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1019661",
-      "journal_or_publisher": "Edizioni della Normale",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Costanza Larese"
@@ -786,8 +786,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/947889",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -799,7 +799,7 @@
       "type": "",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1026472",
-      "journal_or_publisher": "JOURNAL OF APPLIED LOGICS",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Costanza Larese",
@@ -813,8 +813,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1020429",
-      "journal_or_publisher": "JOURNAL OF LOGIC AND COMPUTATION",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Alejandro J. Solares-Rojas",
         "Marcello D'Agostino"
@@ -827,8 +827,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/951585",
-      "journal_or_publisher": "BRITISH JOURNAL FOR THE PHILOSOPHY OF SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -840,8 +840,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189784",
-      "journal_or_publisher": "ARGUMENT & COMPUTATION",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -853,8 +853,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/926523",
-      "journal_or_publisher": "JOURNAL OF LOGIC AND COMPUTATION",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni",
         "Paolo Baldi"
@@ -867,7 +867,7 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/945277",
-      "journal_or_publisher": "KRITERION",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Jürgen Landes"
@@ -880,8 +880,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189777",
-      "journal_or_publisher": "PROCEEDINGS OF THE INTERNATIONAL JOINT CONFERENCE ON AUTONOMOUS AGENTS AND MULTIAGENT SYSTEMS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -893,8 +893,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/977629",
-      "journal_or_publisher": "LOGIC, EPISTEMOLOGY, AND THE UNITY OF SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -906,8 +906,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/938149",
-      "journal_or_publisher": "ERKENNTNIS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -919,8 +919,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/940786",
-      "journal_or_publisher": "JOURNAL OF PHILOSOPHICAL LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -932,8 +932,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/938992",
-      "journal_or_publisher": "JOURNAL OF EVALUATION IN CLINICAL PRACTICE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -945,7 +945,7 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1026524",
-      "journal_or_publisher": "THE REASONER",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Costanza Larese"
@@ -958,8 +958,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1017708",
-      "journal_or_publisher": "ARGUMENTA",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese"
       ]
@@ -971,8 +971,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/937846",
-      "journal_or_publisher": "THE JOURNAL OF ARTIFICIAL INTELLIGENCE RESEARCH",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -984,8 +984,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/948199",
-      "journal_or_publisher": "HUMAN PERSPECTIVES IN HEALTH SCIENCES AND TECHNOLOGY",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Jürgen Landes"
       ]
@@ -997,8 +997,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/929465",
-      "journal_or_publisher": "College Publications",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1010,7 +1010,7 @@
       "type": "Book (editor)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/948032",
-      "journal_or_publisher": "FernUniversität in Hagen",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Jürgen Landes"
@@ -1023,8 +1023,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1024395",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -1036,8 +1036,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189782",
-      "journal_or_publisher": "ANNALS OF MATHEMATICS AND OF ARTIFICIAL INTELLIGENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -1049,8 +1049,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/951130",
-      "journal_or_publisher": "College Publications",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -1062,8 +1062,8 @@
       "type": "Doctoral Thesis",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/931483",
-      "journal_or_publisher": "Università degli Studi di Milano",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Alejandro J. Solares-Rojas"
       ]
@@ -1075,8 +1075,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/978235",
-      "journal_or_publisher": "LOGIQUE ET ANALYSE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Ekaterina Kubyshkina"
       ]
@@ -1088,10 +1088,23 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/928484",
-      "journal_or_publisher": "THE REASONER",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Paolo Baldi"
+      ]
+    },
+    {
+      "title": "A Triple Uniqueness of the Maximum Entropy Approach",
+      "year": 2021,
+      "authors": "Landes, J",
+      "type": "Book Part (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/948210",
+      "journal_or_publisher": "",
+      "abstract": "",
+      "members": [
+        "Jürgen Landes"
       ]
     },
     {
@@ -1101,8 +1114,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1026523",
-      "journal_or_publisher": "JOURNAL OF APPLIED LOGICS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese",
         "Marcello D'Agostino"
@@ -1115,8 +1128,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/917265",
-      "journal_or_publisher": "STUDIES IN COMPUTATIONAL INTELLIGENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1128,10 +1141,23 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1036351",
-      "journal_or_publisher": "LECTURE NOTES IN COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
+      ]
+    },
+    {
+      "title": "EA³: A softmax algorithm for evidence appraisal aggregation [EA(3): A softmax algorithm for evidence appraisal aggregation]",
+      "year": 2021,
+      "authors": "De Pretis, Francesco Landes, J",
+      "type": "Article (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/938996",
+      "journal_or_publisher": "",
+      "abstract": "",
+      "members": [
+        "Jürgen Landes"
       ]
     },
     {
@@ -1141,8 +1167,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/976268",
-      "journal_or_publisher": "JOURNAL OF APPLIED NON-CLASSICAL LOGICS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1155,7 +1181,7 @@
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189795",
       "journal_or_publisher": "",
-      "abstract": "-",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -1167,8 +1193,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/976208",
-      "journal_or_publisher": "JOURNAL OF PHILOSOPHICAL LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1180,8 +1206,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/901310",
-      "journal_or_publisher": "IJCAI Organization",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1193,8 +1219,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/875475",
-      "journal_or_publisher": "PROCEEDINGS OF MACHINE LEARNING RESEARCH",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1206,8 +1232,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/869454",
-      "journal_or_publisher": "FOUNDATIONS OF SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -1219,36 +1245,10 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/871297",
-      "journal_or_publisher": "LECTURE NOTES IN ARTIFICIAL INTELLIGENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
-      ]
-    },
-    {
-      "title": "The Entropy-Limit (Conjecture) for Σ₂-Premisses [The Entropy-Limit (Conjecture) for Sigma(2)-Premisses]",
-      "year": 2021,
-      "authors": "J. Landes",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/938991",
-      "journal_or_publisher": "STUDIA LOGICA",
-      "abstract": "-",
-      "members": [
-        "Jürgen Landes"
-      ]
-    },
-    {
-      "title": "The Principal Principle, admissibility, and normal informal standards of what is reasonable",
-      "year": 2021,
-      "authors": "J. Landes",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/938995",
-      "journal_or_publisher": "EUROPEAN JOURNAL FOR PHILOSOPHY OF SCIENCE",
-      "abstract": "-",
-      "members": [
-        "Jürgen Landes"
       ]
     },
     {
@@ -1258,8 +1258,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/828073",
-      "journal_or_publisher": "THE IFCOLOG JOURNAL OF LOGICS AND THEIR APPLICATIONS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese",
         "Marcello D'Agostino"
@@ -1272,8 +1272,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/856476",
-      "journal_or_publisher": "PROCEEDINGS OF MACHINE LEARNING RESEARCH",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1285,8 +1285,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/774679",
-      "journal_or_publisher": "IJCAI",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -1298,8 +1298,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/743342",
-      "journal_or_publisher": "ARTIFICIAL INTELLIGENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1311,8 +1311,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/774677",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF COMPUTATIONAL INTELLIGENCE SYSTEMS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1324,8 +1324,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/738636",
-      "journal_or_publisher": "COMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino",
         "Paolo Baldi"
@@ -1338,8 +1338,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/738576",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni",
         "Paolo Baldi"
@@ -1352,8 +1352,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/637126",
-      "journal_or_publisher": "STUDIA LOGICA",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -1365,8 +1365,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1026525",
-      "journal_or_publisher": "ISONOMIA",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese"
       ]
@@ -1378,8 +1378,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/738639",
-      "journal_or_publisher": "FUZZY SETS AND SYSTEMS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1391,8 +1391,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1035191",
-      "journal_or_publisher": "THEORETICAL COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1404,8 +1404,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189755",
-      "journal_or_publisher": "LECTURE NOTES IN COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -1417,8 +1417,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1035309",
-      "journal_or_publisher": "PROCEEDINGS OF ACM ON PROGRAMMING LANGUAGES",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1430,8 +1430,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/726695",
-      "journal_or_publisher": "ANALITICA",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -1443,7 +1443,7 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/917271",
-      "journal_or_publisher": "THE REASONER",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Paolo Baldi"
@@ -1456,7 +1456,7 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/726683",
-      "journal_or_publisher": "I QUADERNI DELLA ASSOCIAZIONE FRANCESCO BARONE",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Marcello D'Agostino"
@@ -1469,8 +1469,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189786",
-      "journal_or_publisher": "CEUR WORKSHOP PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -1482,8 +1482,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/774975",
-      "journal_or_publisher": "Atlantis Press",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1495,8 +1495,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1189515",
-      "journal_or_publisher": "Computing Research Repository (CoRR)",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Stipe Pandžić"
       ]
@@ -1508,8 +1508,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1035228",
-      "journal_or_publisher": "ELECTRONIC PROCEEDINGS IN THEORETICAL COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1521,8 +1521,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/503017",
-      "journal_or_publisher": "STUDIA LOGICA",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1534,8 +1534,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/504513",
-      "journal_or_publisher": "PHILOSOPHY & TECHNOLOGY",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1547,8 +1547,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1036352",
-      "journal_or_publisher": "ACM TRANSACTIONS ON COMPUTATIONAL LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1560,8 +1560,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/637124",
-      "journal_or_publisher": "PHILOSOPHY & TECHNOLOGY",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Marcello D'Agostino"
       ]
@@ -1573,8 +1573,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/514432",
-      "journal_or_publisher": "THE JOURNAL OF SYMBOLIC LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1586,8 +1586,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/875460",
-      "journal_or_publisher": "ADVANCES IN INTELLIGENT SYSTEMS AND COMPUTING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1599,8 +1599,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1035230",
-      "journal_or_publisher": "PROCEEDINGS - SYMPOSIUM ON LOGIC IN COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1612,8 +1612,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/875492",
-      "journal_or_publisher": "IEEE INTERNATIONAL FUZZY SYSTEMS CONFERENCE PROCEEDINGS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1625,8 +1625,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1035249",
-      "journal_or_publisher": "JOURNAL OF WORLD PHILOSOPHIES",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1638,8 +1638,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/875496",
-      "journal_or_publisher": "COMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1651,8 +1651,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/786327",
-      "journal_or_publisher": "ALGEBRA UNIVERSALIS",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1664,8 +1664,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1036349",
-      "journal_or_publisher": "College Publications",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1677,8 +1677,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/326168",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1690,8 +1690,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1035288",
-      "journal_or_publisher": "LECTURE NOTES IN COMPUTER SCIENCE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Francesco A. Genco"
       ]
@@ -1703,8 +1703,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1019659",
-      "journal_or_publisher": "LETTERA MATEMATICA",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese"
       ]
@@ -1716,8 +1716,8 @@
       "type": "Book Part (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/875477",
-      "journal_or_publisher": "PROCEEDINGS - INTERNATIONAL SYMPOSIUM ON MULTIPLE-VALUED LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Paolo Baldi"
       ]
@@ -1729,7 +1729,7 @@
       "type": "Book (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/350419",
-      "journal_or_publisher": "Edizioni della Normale",
+      "journal_or_publisher": "",
       "abstract": "",
       "members": [
         "Hykel Hosni"
@@ -1742,8 +1742,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/326104",
-      "journal_or_publisher": "JOURNAL OF APPLIED LOGIC",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1755,8 +1755,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/1019660",
-      "journal_or_publisher": "LETTERA MATEMATICA PRISTEM",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Costanza Larese"
       ]
@@ -1768,8 +1768,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/326052",
-      "journal_or_publisher": "SYNTHESE",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
@@ -1781,8 +1781,8 @@
       "type": "Article (author)",
       "doi": "",
       "air_url": "https://air.unimi.it/handle/2434/326233",
-      "journal_or_publisher": "INTERNATIONAL JOURNAL OF APPROXIMATE REASONING",
-      "abstract": "-",
+      "journal_or_publisher": "",
+      "abstract": "",
       "members": [
         "Hykel Hosni"
       ]
