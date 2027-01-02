@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T12:56:44+00:00",
+  "generated_at": "2027-01-02T11:36:23+00:00",
   "member_count": 10,
-  "item_count": 133,
+  "item_count": 134,
   "warnings": [
     "Giuseppe Primiero: CSV export failed (CSV export for Giuseppe Primiero did not yield any items)",
     "Giuseppe Primiero: BIBTEX export failed (BibTeX export for Giuseppe Primiero did not yield any items)",
@@ -500,8 +500,7 @@
       "journal_or_publisher": "",
       "abstract": "",
       "members": [
-        "Francesco A. Genco",
-        "Giuseppe Primiero"
+        "Francesco A. Genco"
       ]
     },
     {
@@ -568,6 +567,19 @@
       "abstract": "",
       "members": [
         "Francesco A. Genco"
+      ]
+    },
+    {
+      "title": "Handling Mobility Failures by Modal Types",
+      "year": 2024,
+      "authors": "Primiero, Giuseppe",
+      "type": "Book Part (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/1106148",
+      "journal_or_publisher": "",
+      "abstract": "",
+      "members": [
+        "Giuseppe Primiero"
       ]
     },
     {
@@ -1502,6 +1514,19 @@
       ]
     },
     {
+      "title": "Classical logic, argument and dialectic",
+      "year": 2018,
+      "authors": "M. D'Agostino S. Modgil",
+      "type": "Article (author)",
+      "doi": "",
+      "air_url": "https://air.unimi.it/handle/2434/588205",
+      "journal_or_publisher": "",
+      "abstract": "",
+      "members": [
+        "Marcello D'Agostino"
+      ]
+    },
+    {
       "title": "Classical Proofs as Parallel Programs",
       "year": 2018,
       "authors": "Aschieri, Federico Ciabattoni, Agata Genco, Francesco Antonio",
@@ -1551,19 +1576,6 @@
       "abstract": "",
       "members": [
         "Francesco A. Genco"
-      ]
-    },
-    {
-      "title": "Introduction : the Governance of Algorithms",
-      "year": 2018,
-      "authors": "D’Agostino, Marcello Durante, Massimo",
-      "type": "Article (author)",
-      "doi": "",
-      "air_url": "https://air.unimi.it/handle/2434/637124",
-      "journal_or_publisher": "",
-      "abstract": "",
-      "members": [
-        "Marcello D'Agostino"
       ]
     },
     {
